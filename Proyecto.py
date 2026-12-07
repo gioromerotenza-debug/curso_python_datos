@@ -43,3 +43,62 @@ with open ("Nueva_base.csv", "r", encoding="utf-8-sig") as archivo:
 #          print("No admitido")
 #     else:
 #         print("admitido")
+
+
+import csv
+
+lista_datos=[]
+
+with open ("Nueva_base.csv", "r", encoding="utf-8-sig") as archivo:
+    lector = csv.DictReader(archivo)
+    lista_datos = list(lector)
+
+#print(lista_datos[0])  # diccionario de listas
+
+    consulta = print("Digite su numero solicitud: ")  ## RF10 consulta interactiva
+    consecutivo = int(input()) - 1
+    print(lista_datos[consecutivo])
+
+with open ("Nueva_base.csv", "r", encoding="utf-8-sig") as archivo:
+    lector = csv.DictReader(archivo)
+
+    puntajes_icfes = [int(fila["PUNTAJE ICFES"]) for fila in lector]
+    
+    print(puntajes_icfes)
+
+#with open ("Nueva_base.csv", "r", encoding="utf-8-sig") as archivo:
+#    lector = csv.DictReader(archivo)
+    
+#    for linea in lector:
+#        print(linea["NOMBRE Y APELLIDO"].upper()) #cambio a mayuscula fija rf5
+       
+Admitidos = 0
+No_admitidos = 0
+
+for puntaje in puntajes_icfes:
+    if puntaje <= 65:
+        No_admitidos += 1
+    else:
+        Admitidos += 1
+
+print("Total aspirantes admitidos: ", Admitidos)
+print("Total aspirantes no admitidos: ", No_admitidos)
+
+tasa_admitidos = Admitidos/len(puntajes_icfes)
+print("Tasa de admitidos: ", tasa_admitidos*100)
+
+tasa_no_admitidos = (No_admitidos/len(puntajes_icfes))
+round(tasa_no_admitidos, 2)
+print("Tasa de no admitidos: ",  tasa_no_admitidos*100)
+
+from collections import Counter
+import csv
+from pathlib import Path
+import statistics
+import matplotlib.pyplot as plt
+
+modas = statistics.multimode(puntajes_icfes)
+mediana = statistics.median(puntajes_icfes)
+
+print("Moda(s):", modas)
+print("Mediana:", mediana)
