@@ -125,3 +125,16 @@ total = len(lista_datos)
 print("Conclusiones:")
 print("-", round(Admitidos/total*100, 2), "% admitidos y", round(No_admitidos/total*100, 2), "% no admitidos")
 print("- Media", round(media, 2), "y mediana", mediana, "estan cercanas")
+
+
+#CONCLUSIONES
+
+#Durante la realización del ejercicio podemos concluir lo siguiente:
+
+#- Python es un lenguaje muy amigable que nos permite realizar desde ejercicios de manejos de datos pequeños, hasta automatizar grandes procesos del día como lo realizamos actualmente, en el cual por medio de una base de datos sencilla, buscamos la manera de modelar los datos, crear interfaces, realizar consultas.
+
+#- Algunos conceptos de estadística principalmente inferencial, nos permitió trabajar con una base de datos, interpretando los  resultados y predecir posibles situaciones futuras, en nuestro caso conocemos el comportamiento de una población en una universidad por medio de la moda y la media. 
+
+#- los resultados e impresiones que realizamos  respecto a los datos nos permite conocer ciertas tendencias antes de realziar el proceso de selección de los alumnos ya que actúa como un filtro.
+
+#- Nuestro código nos permite realizar un proceso de preselección basado en los resultados obtenidos en las pruebas icfes, lo cual es importante ya que permite automatizar el proceso de selección.
