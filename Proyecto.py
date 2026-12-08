@@ -111,3 +111,17 @@ for fila in lista_datos:
     categorias.add(fila["FACULTAD"])
 
 print("Facultades:", categorias)
+
+#media
+
+media = statistics.mean(puntajes_icfes)
+print("Media:", media)
+
+plt.bar(["Admitidos", "No admitidos"], [Admitidos, No_admitidos], color=["#2ecc71", "#e74c3c"])
+plt.title("Aspirantes por estado")
+plt.show()
+
+total = len(lista_datos)
+print("Conclusiones:")
+print("-", round(Admitidos/total*100, 2), "% admitidos y", round(No_admitidos/total*100, 2), "% no admitidos")
+print("- Media", round(media, 2), "y mediana", mediana, "estan cercanas")
