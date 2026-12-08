@@ -55,7 +55,7 @@ with open ("Nueva_base.csv", "r", encoding="utf-8-sig") as archivo:
 
 #print(lista_datos[0])  # diccionario de listas
 
-    consulta = print("Digite su numero solicitud: ")  ## RF10 consulta interactiva
+    consulta = print("Digite numero de solicitud: ")  ## RF10 consulta interactiva
     consecutivo = int(input()) - 1
     print(lista_datos[consecutivo])
 
