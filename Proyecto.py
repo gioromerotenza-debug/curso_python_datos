@@ -66,11 +66,11 @@ with open ("Nueva_base.csv", "r", encoding="utf-8-sig") as archivo:
     
     print(puntajes_icfes)
 
-#with open ("Nueva_base.csv", "r", encoding="utf-8-sig") as archivo:
-#    lector = csv.DictReader(archivo)
+with open ("Nueva_base.csv", "r", encoding="utf-8-sig") as archivo:
+    lector = csv.DictReader(archivo)
     
-#    for linea in lector:
-#        print(linea["NOMBRE Y APELLIDO"].upper()) #cambio a mayuscula fija rf5
+    for linea in lector:
+        print(linea["NOMBRE Y APELLIDO"].upper()) #cambio a mayuscula fija rf5
        
 Admitidos = 0
 No_admitidos = 0
