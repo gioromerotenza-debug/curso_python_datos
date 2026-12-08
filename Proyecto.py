@@ -102,3 +102,12 @@ mediana = statistics.median(puntajes_icfes)
 
 print("Moda(s):", modas)
 print("Mediana:", mediana)
+
+#Categortias distintas mediante set:
+
+categorias = set()
+
+for fila in lista_datos:
+    categorias.add(fila["FACULTAD"])
+
+print("Facultades:", categorias)
