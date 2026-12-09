@@ -1,0 +1,42 @@
+# Solicitudes de Admision
+
+## Descripcion:
+
+Este Codigo carga un archivo csv, organizando y clasificando la informacion sobre las admisiones de 22 estudiantes para 6 facultades, teniendo en cuenta los puntajes ICFES y clasificando a los estudiantes en dos grupos: Admitidos (Mayor a 65) y No Admitidos (Menor a 65). Empleamos conceptos de estadisticas y automatizamos el proceso de admision.
+
+##  Procesos:
+
+- Lectura Archivo csv.
+- Manejamos el concepto de listas de diccionarios para traer la informacion del archivo.
+- Estas listas nos permitieron manipular y conocer las categorias incluidas dentro del archivo trabajado.
+- Consultar cada estudiante simplemente usando su consecutivo correspondiente.
+- Para simplificar y automatizar procesos, usamos contadores y condicionales como if/else para clasificar a los estudiates segun su puntaje ICFES en Admitidos y No Admitidos.
+- Al analizar los registros de los aspirantes, usamos y aplicamos conceptos basicos de estadistica.
+- Generamos la automatizacion para la consulta de cada una de las categorias dentro del archivo.
+- Creamos un grafico de barras que compara la cantidad de estudiantes Admitidos y No Admitidos.
+
+## Conclusiones:
+
+- Python es un lenguaje muy amigable que nos permite realizar desde ejercicios de manejos de datos pequeños, hasta automatizar grandes procesos del día como lo realizamos actualmente, en el cual por medio de una base de datos sencilla, buscamos la manera de modelar los datos, crear interfaces, realizar consultas.
+
+- Algunos conceptos de estadística principalmente inferencial, nos permitió trabajar con una base de datos, interpretando los  resultados y predecir posibles situaciones futuras, en nuestro caso conocemos el comportamiento de una población en una universidad por medio de la moda y la media. 
+
+- Los resultados e impresiones que realizamos  respecto a los datos nos permite conocer ciertas tendencias antes de realizar el proceso de selección de los alumnos ya que actúa como un filtro.
+
+- Nuestro código nos permite realizar un proceso de preselección basado en los resultados obtenidos en las pruebas ICFES, lo cual es importante ya que permite automatizar el proceso de selección.
+
+# Herramientas utilizadas
+
+- Excel
+- Visula studio code
+- GIT
+- GitHub
+- Librerias de Python (CSV, Statistics, Matplotlib)
+
+
+# Desarrolladores
+
+- Cristian Villarreal
+- Richard Rodriguez
+- Erick Romero
+- Felipe Arias
